@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="index.js" defer></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="lhs-content">
+            <p>EasyWatch</p>
+            <div class="input-cont">
+                <input type="search" placeholder="Search Movies">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="rhs-content">
+            <ul>
+                <li>Profile</li>
+                <hr id="head">
+                <li>Saved</li>
+                <hr id="head">
+                <li>Premium</li>
+                <i id="sun" class="fa-solid fa-sun"></i>
+            </ul>
+        </div>
+    </header>
+    <div class="main-wrapper">
+        <aside>
+            <ul class="sort-movies">
+                <li>
+                    <i class="fa-solid fa-clapperboard"></i>
+                    Shorts
+                </li>
+                <li>
+                    <i class="fa-solid fa-fire"></i>
+                    Trending
+                </li>
+                <li>
+                    <i class="fa-solid fa-tv"></i>
+                    TV Shows
+                </li>
+                <li>
+                    <i class="fa-solid fa-at"></i>
+                    Commercials
+                </li>
+            </ul>
+            <hr>
+            <ul>
+                <li>
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    History
+                </li>
+                <li>
+                    <i class="fa-solid fa-bookmark"></i>
+                    Saved
+                </li>
+                <li>
+                    <i class="fa-solid fa-book"></i>
+                    My Library
+                </li>
+                <li>
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    Downloads
+                </li>
+            </ul>
+            <hr>
+            <ul class="end-aside">
+                <li>
+                    <i class="fa-solid fa-user"></i>
+                    Account
+                </li>
+                <li>
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </li>
+                <li>
+                    <i class="fa-solid fa-circle-info"></i>
+                    Information
+                </li>
+                <li>
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Log out
+                </li>
+            </ul>
+            <ul class="end-info">
+                <li>@2025 VMC</li>
+                <li>All rights reserved</li>
+            </ul>
+        </aside>
+        <main>
+            <div class="main-container">
+                <div class="options">
+                    <ul>
+                        <li>All Movies</li>
+                        <li>Popular</li>
+                        <li>New Releases</li>
+                        <li>Top Rated</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="userSearch"></div>
+            <div class="movie-section">
+                <p style="color: rgb(16, 157, 157)">Action</p>
+                <div class="action"></div>
+                <p style="color: rgb(16, 157, 157)">Adventure</p>
+                <div class="adventure"></div>
+                <p style="color: rgb(16, 157, 157)">Comedy</p>
+                <div class="comedy"></div>
+            </div>
+            <p id="error">No Movie found!</p>
+        </main>
+    </div>
+
+    <footer>
+
+    </footer>
+</body>
+
+</html>
